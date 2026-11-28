@@ -1,0 +1,9 @@
+.DS_Store
+/dist/
+/response.json
+/infra/response.json
+/infra/vector-outputs.json
+/infra/events/search-omni.json
+
+# npm dependencies are managed under infra.
+/package-lock.json
